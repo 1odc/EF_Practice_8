@@ -1,7 +1,9 @@
 ﻿using System.Data;
 using Microsoft.Data.SqlClient;
 using Dapper;
-
+using System.Text;
+Console.OutputEncoding = Encoding.UTF8;
+Console.InputEncoding = Encoding.UTF8;
 IDbConnection? connection = null;
 const string connString =
     "Server=localhost;Database=MailingListDB;Trusted_Connection=True;TrustServerCertificate=True;";
